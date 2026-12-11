@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { PortfolioProvider } from "@/context/PortfolioContext";
 import "./globals.css";
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full bg-[#050505] font-sans text-white">
         <PortfolioProvider>{children}</PortfolioProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
